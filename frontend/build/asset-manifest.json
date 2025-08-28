@@ -1,0 +1,33 @@
+{
+  "files": {
+    "main.css": "/static/css/main.a7eaed37.css",
+    "main.js": "/static/js/main.892f2ddb.js",
+    "static/media/sprayer.png": "/static/media/sprayer.d409cb6233e096f063e4.png",
+    "static/media/karona.png": "/static/media/karona.c452702ce46aad691773.png",
+    "static/media/screenshot-yandex 1.png": "/static/media/screenshot-yandex 1.3447c87b64f158484159.png",
+    "static/media/baget.png": "/static/media/baget.967c90c7c18163775e43.png",
+    "static/media/kalso.png": "/static/media/kalso.4ac13b8012337c06f0f6.png",
+    "static/media/karniz.png": "/static/media/karniz.df0923c3c5691f7e7b9b.png",
+    "static/media/Gilroy-ExtraBold.otf": "/static/media/Gilroy-ExtraBold.0094146a0505298ed06a.otf",
+    "static/media/Gilroy-Light.otf": "/static/media/Gilroy-Light.cc7ab55d27205bd64001.otf",
+    "static/media/fintech.svg": "/static/media/fintech.f9ae089e3a8adf6c1ff22a0da58086d2.svg",
+    "static/media/noj.png": "/static/media/noj.a9abbe499e0698ad6055.png",
+    "static/media/videokonsultaciya.svg": "/static/media/videokonsultaciya.7502d6452b03f3b01bc1427bbe625b85.svg",
+    "static/media/faq.svg": "/static/media/faq.7e579d6dc0c477964266b84f79a9ab88.svg",
+    "static/media/napishite_zvonite.svg": "/static/media/napishite_zvonite.5ebd61ddb176f64d1a2ad968b4591551.svg",
+    "static/media/insta.svg": "/static/media/insta.1b435a6759b522994ea11ddbe82a7746.svg",
+    "static/media/logo.svg": "/static/media/logo.5371a5c5e96aa398eb1b025896d5ad82.svg",
+    "static/media/youtube.svg": "/static/media/youtube.ed0f9eb76e5524f60537f4c89cdf3d39.svg",
+    "static/media/facebook.svg": "/static/media/facebook.c03f21076cbc4a9cfbed472a523225ae.svg",
+    "static/media/telegram.svg": "/static/media/telegram.6bbb4ca3adc529ec41943fdb024d6ea4.svg",
+    "static/media/heart-regular.svg": "/static/media/heart-regular.57123b14fa2794ebe80cdd5787a3f047.svg",
+    "static/media/heart-solid.svg": "/static/media/heart-solid.a7f365842b577ed1b32d422d6ad5fe04.svg",
+    "index.html": "/index.html",
+    "main.a7eaed37.css.map": "/static/css/main.a7eaed37.css.map",
+    "main.892f2ddb.js.map": "/static/js/main.892f2ddb.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a7eaed37.css",
+    "static/js/main.892f2ddb.js"
+  ]
+}

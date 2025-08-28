@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /error
+
+Sitemap: http://www.basito.uz/sitemap.xml
+Host: http://www.basito.uz/
